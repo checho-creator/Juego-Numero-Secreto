@@ -1,4 +1,4 @@
-<h1 align = "center">Sistema de registro</h1>
+<h1 align = "center">PROYECTOS DE ORACLE ONE - ALURA LATAM</h1>
 
 [imagen de portada]<img width="2000" height="600" alt="Imagen de Portada de Artículo de LinkedIn Inversión Finanzas Marco Foto Profesional Degradado" src="https://github.com/user-attachments/assets/3b642873-5e87-4937-b6c6-71c4c328ab4f" />
 
